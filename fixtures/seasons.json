@@ -1,0 +1,289 @@
+{
+	"data": [
+		{
+			"id": "G6Q9GGV46",
+			"channel_id": "crunchyroll",
+			"title": "JUJUTSU KAISEN",
+			"slug_title": "jujutsu-kaisen",
+			"series_id": "GRDV0019R",
+			"season_display_number": "",
+			"season_sequence_number": 1,
+			"season_number": 1,
+			"is_complete": false,
+			"description": "Although born with tremendous power, Itadori Yuji lives a completely ordinary life. One day, to save a classmate, he eats a cursed finger, and now Ryomen Sukuna lives in Itadori’s soul. Guided by the Jujutsu Sorcerers, he joins the Tokyo Metropolitan Jujutsu Technical High School, an organization that fights the curses. Now begins the heroic tale of a boy who became a curse to end a curse.",
+			"keywords": [
+				"fall-2020",
+				"winter-2021"
+			],
+			"season_tags": [
+				"fall-2020",
+				"winter-2021"
+			],
+			"images": {},
+			"extended_maturity_rating": {
+				"system": "cr-tv",
+				"rating": "16",
+				"level": "M2"
+			},
+			"maturity_ratings": [
+				"TV-14"
+			],
+			"content_descriptors": [
+				"Violence",
+				"Profanity",
+				"Nudity",
+				"Smoking"
+			],
+			"content_descriptors_with_symbol": [
+				{
+					"label": "Violence"
+				},
+				{
+					"label": "Profanity"
+				},
+				{
+					"label": "Nudity"
+				},
+				{
+					"label": "Smoking"
+				}
+			],
+			"is_mature": false,
+			"mature_blocked": false,
+			"is_subbed": true,
+			"is_dubbed": true,
+			"is_simulcast": false,
+			"seo_title": "",
+			"seo_description": "",
+			"availability_notes": "[link url=\"https://bit.ly/2K0U62d\"]You've Watched the Anime, Now Read the Manga! Manga Available in Print and Digital from VIZ![/link]",
+			"audio_locales": [
+				"ja-JP"
+			],
+			"subtitle_locales": [
+				"ru-RU",
+				"fr-FR",
+				"es-ES",
+				"pl-PL",
+				"es-419",
+				"de-DE",
+				"pt-BR",
+				"en-US",
+				"ar-SA",
+				"it-IT"
+			],
+			"audio_locale": "ja-JP",
+			"identifier": "GRDV0019R|S00170749",
+			"number_of_episodes": 24
+		},
+		{
+			"id": "G6MGC3778",
+			"channel_id": "crunchyroll",
+			"title": "JUJUTSU KAISEN Season 2",
+			"slug_title": "jujutsu-kaisen-season-2",
+			"series_id": "GRDV0019R",
+			"season_display_number": "",
+			"season_sequence_number": 2,
+			"season_number": 2,
+			"is_complete": false,
+			"description": "The past comes to light when second-year students Satoru Gojo and Suguru Geto are tasked with escorting young Riko Amanai to Master Tengen. But when a non-sorcerer user tries to kill them, their mission to protect the Star Plasma Vessel threatens to turn them into bitter enemies and cement their destinies—one as the world’s strongest sorcerer, and the other its most twisted curse user!",
+			"keywords": [
+				"summer-2023",
+				"fall-2023"
+			],
+			"season_tags": [
+				"summer-2023",
+				"fall-2023"
+			],
+			"images": {},
+			"extended_maturity_rating": {
+				"system": "cr-tv",
+				"rating": "16",
+				"level": "M2"
+			},
+			"maturity_ratings": [
+				"TV-14"
+			],
+			"content_descriptors": [
+				"Violence",
+				"Profanity",
+				"Nudity",
+				"Smoking"
+			],
+			"content_descriptors_with_symbol": [
+				{
+					"label": "Violence"
+				},
+				{
+					"label": "Profanity"
+				},
+				{
+					"label": "Nudity"
+				},
+				{
+					"label": "Smoking"
+				}
+			],
+			"is_mature": false,
+			"mature_blocked": false,
+			"is_subbed": true,
+			"is_dubbed": true,
+			"is_simulcast": false,
+			"seo_title": "",
+			"seo_description": "",
+			"availability_notes": "",
+			"audio_locales": [
+				"ja-JP"
+			],
+			"subtitle_locales": [
+				"ar-SA",
+				"ru-RU",
+				"pl-PL",
+				"de-DE",
+				"en-US",
+				"fr-FR",
+				"it-IT",
+				"pt-BR",
+				"es-419",
+				"es-ES"
+			],
+			"audio_locale": "ja-JP",
+			"identifier": "GRDV0019R|S00267967",
+			"number_of_episodes": 23
+		},
+		{
+			"id": "GS00376589JAJP",
+			"channel_id": "crunchyroll",
+			"title": "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
+			"slug_title": "jujutsu-kaisen-hidden-inventory--premature-death--the-movie",
+			"series_id": "GRDV0019R",
+			"season_display_number": "",
+			"season_sequence_number": 3,
+			"season_number": 3,
+			"is_complete": false,
+			"description": "The past comes to light when second-year students Satoru Gojo and Suguru Geto are tasked with escorting young Riko Amanai to Master Tengen. But when a non-sorcerer tries to kill them, their mission to protect the Star Plasma Vessel threatens to turn them into bitter enemies and cement their destinies—one as the world’s strongest sorcerer, and the other its most twisted curse user!",
+			"keywords": [],
+			"season_tags": [],
+			"images": {},
+			"extended_maturity_rating": {
+				"system": "cr-tv",
+				"rating": "16",
+				"level": "M2"
+			},
+			"maturity_ratings": [
+				"TV-14"
+			],
+			"content_descriptors": [
+				"Violence",
+				"Profanity",
+				"Smoking"
+			],
+			"content_descriptors_with_symbol": [
+				{
+					"label": "Violence"
+				},
+				{
+					"label": "Profanity"
+				},
+				{
+					"label": "Smoking"
+				}
+			],
+			"is_mature": false,
+			"mature_blocked": false,
+			"is_subbed": true,
+			"is_dubbed": true,
+			"is_simulcast": false,
+			"seo_title": "",
+			"seo_description": "",
+			"availability_notes": "",
+			"audio_locales": [
+				"ja-JP"
+			],
+			"subtitle_locales": [
+				"it-IT",
+				"en-US",
+				"de-DE",
+				"pt-BR",
+				"es-419",
+				"es-ES",
+				"fr-FR"
+			],
+			"audio_locale": "ja-JP",
+			"identifier": "GRDV0019R|S00376589",
+			"number_of_episodes": 1
+		},
+		{
+			"id": "GS00365546JAJP",
+			"channel_id": "crunchyroll",
+			"title": "JUJUTSU KAISEN Season 3",
+			"slug_title": "jujutsu-kaisen-season-3",
+			"series_id": "GRDV0019R",
+			"season_display_number": "",
+			"season_sequence_number": 5,
+			"season_number": 5,
+			"is_complete": false,
+			"description": "After the unprecedented battle of curses in the Shibuya Incident, the worst sorcerer in history, Noritoshi Kamo, appears. He sets the Culling Game in motion, trapping sorcerers in a deadly battle royale. Meanwhile, Yuji Itadori faces execution at the hands of the Special Grade Sorcerer, Yuta Okkotsu. Chaos builds as the two sorcerers, trained by the same master, prepare to fight to the death.",
+			"keywords": [
+				"winter-2026"
+			],
+			"season_tags": [
+				"winter-2026"
+			],
+			"images": {},
+			"extended_maturity_rating": {
+				"system": "cr-tv",
+				"rating": "16",
+				"level": "M2"
+			},
+			"maturity_ratings": [
+				"TV-14"
+			],
+			"content_descriptors": [
+				"Profanity",
+				"Smoking",
+				"Violence"
+			],
+			"content_descriptors_with_symbol": [
+				{
+					"label": "Profanity"
+				},
+				{
+					"label": "Smoking"
+				},
+				{
+					"label": "Violence"
+				}
+			],
+			"is_mature": false,
+			"mature_blocked": false,
+			"is_subbed": true,
+			"is_dubbed": true,
+			"is_simulcast": false,
+			"seo_title": "",
+			"seo_description": "",
+			"availability_notes": "",
+			"audio_locales": [
+				"ja-JP"
+			],
+			"subtitle_locales": [
+				"pl-PL",
+				"fr-FR",
+				"en-US",
+				"es-419",
+				"ar-SA",
+				"es-ES",
+				"it-IT",
+				"ru-RU",
+				"de-DE",
+				"pt-BR"
+			],
+			"audio_locale": "ja-JP",
+			"identifier": "GRDV0019R|S00365546",
+			"number_of_episodes": 12
+		}
+	],
+	"meta": {
+		"versions_considered": true
+	},
+	"total": 4
+}

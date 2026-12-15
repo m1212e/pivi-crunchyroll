@@ -1,0 +1,282 @@
+{
+	"total": 1,
+	"data": [
+		{
+			"id": "GRDV0019R",
+			"channel_id": "crunchyroll",
+			"title": "JUJUTSU KAISEN",
+			"slug": "",
+			"slug_title": "jujutsu-kaisen",
+			"description": "Although born with tremendous power, Itadori Yuji lives a completely ordinary life. One day, to save a classmate, he eats a cursed finger, and now Ryomen Sukuna lives in Itadori’s soul. Guided by the Jujutsu Sorcerers, he joins the Tokyo Metropolitan Jujutsu Technical High School, an organization that fights the curses. Now begins the heroic tale of a boy who became a curse to end a curse.",
+			"extended_description": "",
+			"keywords": [
+				"fall-2020",
+				"winter-2021",
+				"shonen"
+			],
+			"season_tags": [
+				"fall-2020",
+				"winter-2021",
+				"summer-2023",
+				"fall-2023",
+				"winter-2026"
+			],
+			"images": {
+				"poster_wide": [
+					[
+						{
+							"width": 320,
+							"height": 180,
+							"type": "poster_wide",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/ede36e8f3e37587c90dbd8f1216d3022.png"
+						},
+						{
+							"width": 600,
+							"height": 338,
+							"type": "poster_wide",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/ede36e8f3e37587c90dbd8f1216d3022.png"
+						},
+						{
+							"width": 640,
+							"height": 360,
+							"type": "poster_wide",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/ede36e8f3e37587c90dbd8f1216d3022.png"
+						},
+						{
+							"width": 800,
+							"height": 450,
+							"type": "poster_wide",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/ede36e8f3e37587c90dbd8f1216d3022.png"
+						},
+						{
+							"width": 1200,
+							"height": 675,
+							"type": "poster_wide",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/ede36e8f3e37587c90dbd8f1216d3022.png"
+						},
+						{
+							"width": 1440,
+							"height": 810,
+							"type": "poster_wide",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/ede36e8f3e37587c90dbd8f1216d3022.png"
+						},
+						{
+							"width": 1600,
+							"height": 900,
+							"type": "poster_wide",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/ede36e8f3e37587c90dbd8f1216d3022.png"
+						},
+						{
+							"width": 1920,
+							"height": 1080,
+							"type": "poster_wide",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/ede36e8f3e37587c90dbd8f1216d3022.png"
+						}
+					]
+				],
+				"poster_tall": [
+					[
+						{
+							"width": 60,
+							"height": 90,
+							"type": "poster_tall",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/d128baf30c0638fafce3fd4e7c9ff37c.png"
+						},
+						{
+							"width": 120,
+							"height": 180,
+							"type": "poster_tall",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/d128baf30c0638fafce3fd4e7c9ff37c.png"
+						},
+						{
+							"width": 240,
+							"height": 360,
+							"type": "poster_tall",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/d128baf30c0638fafce3fd4e7c9ff37c.png"
+						},
+						{
+							"width": 480,
+							"height": 720,
+							"type": "poster_tall",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/d128baf30c0638fafce3fd4e7c9ff37c.png"
+						},
+						{
+							"width": 750,
+							"height": 1125,
+							"type": "poster_tall",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/d128baf30c0638fafce3fd4e7c9ff37c.png"
+						},
+						{
+							"width": 960,
+							"height": 1440,
+							"type": "poster_tall",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/d128baf30c0638fafce3fd4e7c9ff37c.png"
+						},
+						{
+							"width": 1125,
+							"height": 1688,
+							"type": "poster_tall",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/d128baf30c0638fafce3fd4e7c9ff37c.png"
+						},
+						{
+							"width": 1200,
+							"height": 1800,
+							"type": "poster_tall",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/d128baf30c0638fafce3fd4e7c9ff37c.png"
+						},
+						{
+							"width": 1560,
+							"height": 2340,
+							"type": "poster_tall",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/d128baf30c0638fafce3fd4e7c9ff37c.png"
+						}
+					]
+				]
+			},
+			"episode_count": 60,
+			"season_count": 4,
+			"media_count": 60,
+			"content_provider": "MAPPA",
+			"maturity_ratings": [
+				"TV-14"
+			],
+			"extended_maturity_rating": {
+				"system": "cr-tv",
+				"rating": "16",
+				"level": "M2"
+			},
+			"is_mature": false,
+			"mature_blocked": false,
+			"is_subbed": true,
+			"is_dubbed": true,
+			"is_simulcast": false,
+			"seo_title": "",
+			"seo_description": "",
+			"subtitle_locales": [
+				"de-DE",
+				"it-IT",
+				"es-419",
+				"pt-BR",
+				"ru-RU",
+				"es-ES",
+				"fr-FR",
+				"ar-SA",
+				"pl-PL",
+				"en-US"
+			],
+			"rating": {
+				"1s": {
+					"displayed": "8.7",
+					"unit": "K",
+					"percentage": 2
+				},
+				"2s": {
+					"displayed": "3.6",
+					"unit": "K",
+					"percentage": 1
+				},
+				"3s": {
+					"displayed": "10.1",
+					"unit": "K",
+					"percentage": 2
+				},
+				"4s": {
+					"displayed": "42.2",
+					"unit": "K",
+					"percentage": 5
+				},
+				"5s": {
+					"displayed": "799.4",
+					"unit": "K",
+					"percentage": 93
+				},
+				"average": "4.9",
+				"total": 864031
+			},
+			"audio_locales": [
+				"fr-FR",
+				"pl-PL",
+				"de-DE",
+				"pt-BR",
+				"ru-RU",
+				"en-US",
+				"es-ES",
+				"ar-SA",
+				"es-419",
+				"ja-JP",
+				"it-IT"
+			],
+			"availability_status": "available",
+			"availability_notes": "",
+			"series_launch_year": 2020,
+			"awards": [
+				{
+					"text": "2024 Anime Awards Nominee",
+					"icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+					"is_current_award": false,
+					"is_winner": false
+				},
+				{
+					"text": "2023 Anime Awards Winner",
+					"icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+					"is_current_award": false,
+					"is_winner": true
+				},
+				{
+					"text": "2023 Anime Awards Nominee",
+					"icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+					"is_current_award": false,
+					"is_winner": false
+				},
+				{
+					"text": "2022 Anime Awards Winner",
+					"icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+					"is_current_award": false,
+					"is_winner": true
+				},
+				{
+					"text": "2021 Anime Awards Winner",
+					"icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+					"is_current_award": false,
+					"is_winner": true
+				},
+				{
+					"text": "2024 Anime Awards Winner",
+					"icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+					"is_current_award": false,
+					"is_winner": true
+				}
+			],
+			"content_descriptors": [
+				"Violence",
+				"Profanity",
+				"Nudity",
+				"Smoking"
+			],
+			"content_descriptors_with_symbol": [
+				{
+					"label": "Violence"
+				},
+				{
+					"label": "Profanity"
+				},
+				{
+					"label": "Nudity"
+				},
+				{
+					"label": "Smoking"
+				}
+			],
+			"language_presentation": {
+				"audio_notation": "EN",
+				"text_notation": "EN",
+				"is_original_audio": false,
+				"audio_locale": "en-US",
+				"text_locale": "en-US",
+				"audio_notation_reason": "default",
+				"text_notation_reason": "default"
+			}
+		}
+	],
+	"meta": {}
+}

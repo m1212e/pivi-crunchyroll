@@ -1,0 +1,468 @@
+{
+	"data": [
+		{
+			"type": "series",
+			"items": [
+				{
+					"id": "GG5H5XQX4",
+					"external_id": "SRZ.283731",
+					"channel_id": "crunchyroll",
+					"linked_resource_key": "cms:/series/GG5H5XQX4",
+					"new": false,
+					"title": "Frieren: Beyond Journey's End",
+					"description": "After the party of heroes defeated the Demon King, they restored peace to the land and returned to lives of solitude. Generations pass, and the elven mage Frieren comes face to face with humanity’s mortality. She takes on a new apprentice and promises to fulfill old friends’ dying wishes. Can an elven mind make peace with the nature of life and death? Frieren embarks on her quest to find out.",
+					"promo_title": "Frieren: Beyond Journey's End",
+					"promo_description": "After the party of heroes defeated the Demon King, they restored peace to the land and returned to lives of solitude. Generations pass, and the elven mage Frieren comes face to face with humanity’s mortality. She takes on a new apprentice and promises to fulfill old friends’ dying wishes. Can an elven mind make peace with the nature of life and death? Frieren embarks on her quest to find out.",
+					"type": "series",
+					"slug": "",
+					"slug_title": "frieren-beyond-journeys-end",
+					"last_public": "2026-12-14T14:00:00.000Z",
+					"images": {
+						"poster_tall": [
+							[
+								{
+									"width": 60,
+									"height": 90,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/6528adbf0a4e59a5bd22ee3779887838.png"
+								},
+								{
+									"width": 120,
+									"height": 180,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/6528adbf0a4e59a5bd22ee3779887838.png"
+								},
+								{
+									"width": 240,
+									"height": 360,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/6528adbf0a4e59a5bd22ee3779887838.png"
+								},
+								{
+									"width": 480,
+									"height": 720,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/6528adbf0a4e59a5bd22ee3779887838.png"
+								},
+								{
+									"width": 750,
+									"height": 1125,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/6528adbf0a4e59a5bd22ee3779887838.png"
+								},
+								{
+									"width": 960,
+									"height": 1440,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/6528adbf0a4e59a5bd22ee3779887838.png"
+								},
+								{
+									"width": 1125,
+									"height": 1688,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/6528adbf0a4e59a5bd22ee3779887838.png"
+								},
+								{
+									"width": 1200,
+									"height": 1800,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/6528adbf0a4e59a5bd22ee3779887838.png"
+								},
+								{
+									"width": 1560,
+									"height": 2340,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/6528adbf0a4e59a5bd22ee3779887838.png"
+								}
+							]
+						],
+						"poster_wide": [
+							[
+								{
+									"width": 320,
+									"height": 180,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/b291d0413368552a03bc88c7efd92b3e.png"
+								},
+								{
+									"width": 600,
+									"height": 338,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/b291d0413368552a03bc88c7efd92b3e.png"
+								},
+								{
+									"width": 640,
+									"height": 360,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/b291d0413368552a03bc88c7efd92b3e.png"
+								},
+								{
+									"width": 800,
+									"height": 450,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/b291d0413368552a03bc88c7efd92b3e.png"
+								},
+								{
+									"width": 1200,
+									"height": 675,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/b291d0413368552a03bc88c7efd92b3e.png"
+								},
+								{
+									"width": 1440,
+									"height": 810,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/b291d0413368552a03bc88c7efd92b3e.png"
+								},
+								{
+									"width": 1600,
+									"height": 900,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/b291d0413368552a03bc88c7efd92b3e.png"
+								},
+								{
+									"width": 1920,
+									"height": 1080,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/b291d0413368552a03bc88c7efd92b3e.png"
+								}
+							]
+						]
+					},
+					"series_metadata": {
+						"availability_status": "available",
+						"extended_description": "",
+						"episode_count": 38,
+						"season_count": 2,
+						"extended_maturity_rating": {
+							"system": "cr-tv",
+							"rating": "14",
+							"level": "M2",
+							"advisories": []
+						},
+						"maturity_ratings": [
+							"TV-14"
+						],
+						"content_descriptors": [
+							"Violence",
+							"Drug/Alcohol Use",
+							"Profanity"
+						],
+						"content_descriptors_with_symbol": [
+							{
+								"label": "Violence"
+							},
+							{
+								"label": "Drug/Alcohol Use"
+							},
+							{
+								"label": "Profanity"
+							}
+						],
+						"is_mature": false,
+						"mature_blocked": false,
+						"is_subbed": true,
+						"is_dubbed": true,
+						"is_simulcast": false,
+						"linked_guid": "",
+						"availability_notes": "",
+						"audio_locales": [
+							"fr-FR",
+							"pt-BR",
+							"hi-IN",
+							"en-US",
+							"es-419",
+							"te-IN",
+							"pl-PL",
+							"ta-IN",
+							"de-DE",
+							"ar-SA",
+							"es-ES",
+							"ja-JP",
+							"it-IT"
+						],
+						"subtitle_locales": [
+							"pl-PL",
+							"fr-FR",
+							"th-TH",
+							"id-ID",
+							"zh-CN",
+							"en-US",
+							"vi-VN",
+							"zh-HK",
+							"ar-SA",
+							"ru-RU",
+							"es-419",
+							"de-DE",
+							"it-IT",
+							"pt-BR",
+							"es-ES",
+							"ms-MY"
+						],
+						"series_launch_year": 2023,
+						"awards": [
+							{
+								"text": "2025 Anime Awards Nominee",
+								"icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+								"is_current_award": false,
+								"is_winner": false
+							},
+							{
+								"text": "2025 Anime Awards Winner",
+								"icon_url": "https://imgsrv.crunchyroll.com/cdn-cgi/image/width=48,height=48/awards/anime_award_icon.png",
+								"is_current_award": false,
+								"is_winner": true
+							}
+						],
+						"tenant_categories": [
+							"Fantasy",
+							"Adventure",
+							"Drama",
+							"Shonen"
+						],
+						"language_presentation": {
+							"audio_notation": "EN",
+							"text_notation": "EN",
+							"is_original_audio": false,
+							"audio_locale": "en-US",
+							"text_locale": "en-US",
+							"audio_notation_reason": "default",
+							"text_notation_reason": "default"
+						}
+					},
+					"search_metadata": {
+						"score": 663.10455,
+						"rank": 0,
+						"popularity_score": 17.515501022338867
+					},
+					"language_presentation": {
+						"audio_notation": "EN",
+						"text_notation": "EN",
+						"is_original_audio": false,
+						"audio_locale": "en-US",
+						"text_locale": "en-US",
+						"audio_notation_reason": "default",
+						"text_notation_reason": "default"
+					}
+				},
+				{
+					"id": "GRE5XQJV6",
+					"external_id": "SRZ.241846",
+					"channel_id": "crunchyroll",
+					"linked_resource_key": "cms:/series/GRE5XQJV6",
+					"new": false,
+					"title": "Natsume's Book of Friends",
+					"description": "Natsume Takashi has the ability to see spirits, which he has long kept secret. However, once he inherits a strange book that belonged to his deceased grandmother, Reiko, he discovers the reason why spirits surround him.",
+					"promo_title": "Natsume's Book of Friends",
+					"promo_description": "Natsume Takashi has the ability to see spirits, which he has long kept secret. However, once he inherits a strange book that belonged to his deceased grandmother, Reiko, he discovers the reason why spirits surround him.",
+					"type": "series",
+					"slug": "",
+					"slug_title": "natsumes-book-of-friends",
+					"last_public": "2025-11-03T23:00:00.000Z",
+					"images": {
+						"poster_wide": [
+							[
+								{
+									"width": 320,
+									"height": 180,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/b3a8ed833bc516fdaa47a0cbdd8399d7.png"
+								},
+								{
+									"width": 600,
+									"height": 338,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/b3a8ed833bc516fdaa47a0cbdd8399d7.png"
+								},
+								{
+									"width": 640,
+									"height": 360,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/b3a8ed833bc516fdaa47a0cbdd8399d7.png"
+								},
+								{
+									"width": 800,
+									"height": 450,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/b3a8ed833bc516fdaa47a0cbdd8399d7.png"
+								},
+								{
+									"width": 1200,
+									"height": 675,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/b3a8ed833bc516fdaa47a0cbdd8399d7.png"
+								},
+								{
+									"width": 1440,
+									"height": 810,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/b3a8ed833bc516fdaa47a0cbdd8399d7.png"
+								},
+								{
+									"width": 1600,
+									"height": 900,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/b3a8ed833bc516fdaa47a0cbdd8399d7.png"
+								},
+								{
+									"width": 1920,
+									"height": 1080,
+									"type": "poster_wide",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/b3a8ed833bc516fdaa47a0cbdd8399d7.png"
+								}
+							]
+						],
+						"poster_tall": [
+							[
+								{
+									"width": 60,
+									"height": 90,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/60x90/catalog/crunchyroll/6d389c589b8f9627ea44c53efaf0ccda.png"
+								},
+								{
+									"width": 120,
+									"height": 180,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/120x180/catalog/crunchyroll/6d389c589b8f9627ea44c53efaf0ccda.png"
+								},
+								{
+									"width": 240,
+									"height": 360,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/240x360/catalog/crunchyroll/6d389c589b8f9627ea44c53efaf0ccda.png"
+								},
+								{
+									"width": 480,
+									"height": 720,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/480x720/catalog/crunchyroll/6d389c589b8f9627ea44c53efaf0ccda.png"
+								},
+								{
+									"width": 750,
+									"height": 1125,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/750x1125/catalog/crunchyroll/6d389c589b8f9627ea44c53efaf0ccda.png"
+								},
+								{
+									"width": 960,
+									"height": 1440,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/960x1440/catalog/crunchyroll/6d389c589b8f9627ea44c53efaf0ccda.png"
+								},
+								{
+									"width": 1125,
+									"height": 1688,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1125x1688/catalog/crunchyroll/6d389c589b8f9627ea44c53efaf0ccda.png"
+								},
+								{
+									"width": 1200,
+									"height": 1800,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x1800/catalog/crunchyroll/6d389c589b8f9627ea44c53efaf0ccda.png"
+								},
+								{
+									"width": 1560,
+									"height": 2340,
+									"type": "poster_tall",
+									"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/6d389c589b8f9627ea44c53efaf0ccda.png"
+								}
+							]
+						]
+					},
+					"series_metadata": {
+						"availability_status": "available",
+						"extended_description": "",
+						"episode_count": 91,
+						"season_count": 7,
+						"extended_maturity_rating": {
+							"system": "cr-tv",
+							"rating": "12",
+							"level": "M2",
+							"advisories": []
+						},
+						"maturity_ratings": [
+							"TV-14"
+						],
+						"content_descriptors": [
+							"Violence",
+							"Profanity",
+							"Supernatural Horror",
+							"Smoking"
+						],
+						"content_descriptors_with_symbol": [
+							{
+								"label": "Violence"
+							},
+							{
+								"label": "Profanity"
+							},
+							{
+								"label": "Supernatural Horror"
+							},
+							{
+								"label": "Smoking"
+							}
+						],
+						"is_mature": false,
+						"mature_blocked": false,
+						"is_subbed": true,
+						"is_dubbed": true,
+						"is_simulcast": false,
+						"linked_guid": "",
+						"availability_notes": "",
+						"audio_locales": [
+							"ja-JP",
+							"en-US"
+						],
+						"subtitle_locales": [
+							"it-IT",
+							"es-ES",
+							"es-419",
+							"en-US",
+							"ru-RU",
+							"de-DE",
+							"fr-FR",
+							"pt-BR",
+							"ar-SA"
+						],
+						"series_launch_year": 2008,
+						"tenant_categories": [
+							"Supernatural",
+							"Drama",
+							"Fantasy",
+							"Shojo"
+						],
+						"language_presentation": {
+							"audio_notation": "EN",
+							"text_notation": "EN",
+							"is_original_audio": false,
+							"audio_locale": "en-US",
+							"text_locale": "en-US",
+							"audio_notation_reason": "default",
+							"text_notation_reason": "default"
+						}
+					},
+					"search_metadata": {
+						"score": 21.478924,
+						"rank": 1,
+						"popularity_score": 1.0529696941375732
+					},
+					"language_presentation": {
+						"audio_notation": "EN",
+						"text_notation": "EN",
+						"is_original_audio": false,
+						"audio_locale": "en-US",
+						"text_locale": "en-US",
+						"audio_notation_reason": "default",
+						"text_notation_reason": "default"
+					}
+				}
+			],
+			"count": 12
+		}
+	],
+	"total": 1,
+	"meta": {}
+}

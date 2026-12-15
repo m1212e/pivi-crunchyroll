@@ -1,11 +1,11 @@
 {
 	"id": "crunchyroll",
 	"name": "Crunchyroll",
-	"version": "0.1.0",
-	"description": "Browse the Crunchyroll anime catalog on the TV",
+	"version": "0.2.0",
+	"description": "Browse Crunchyroll on the TV: popular, new, simulcasts, genres and search, episodes open on your phone",
 	"protocol": 2,
 	"features": ["dashboard", "screen"],
-	"permissions": ["network"],
+	"permissions": ["network", "storage"],
 	"network": {
 		"domains": ["beta-api.crunchyroll.com", "www.crunchyroll.com"]
 	},
