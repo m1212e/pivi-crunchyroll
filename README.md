@@ -1,6 +1,10 @@
 # Crunchyroll
 
-Browse and watch Crunchyroll on the TV. An app for [pivi](https://github.com/m1212e/pivi).
+Browse Crunchyroll on the TV: popular, new, this season's simulcasts, genres and search, with
+series pages and home cards. An app for [pivi](https://github.com/m1212e/pivi).
+
+Crunchyroll streams are DRM protected, so episodes open on crunchyroll.com on your phone
+instead of playing on the TV.
 
 ```sh
 bun install

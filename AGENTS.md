@@ -12,19 +12,39 @@ protocol. The comments in `node_modules/@pivi/sdk/src/*.ts` are the specificatio
 
 - `manifest.json`: what the app is, which features it implements, and which hosts it may reach
   (`network.domains`). Every host the app contacts must be listed, or it fails silently in pivi.
-- `main.ts`: connects the app to pivi with `defineApp`: the browse, search and series screens and
-  the home cards.
-- `api.ts`: Crunchyroll's app API (beta-api.crunchyroll.com): an anonymous token from the Android
-  TV client's public credentials (`BASIC_AUTH`) gives the catalog — browse, search, series,
-  seasons, episodes. The endpoints were verified against the live API.
+  Images are served from `www.crunchyroll.com/imgsrv/`, so no separate image host is needed.
+- `main.ts`: connects the app to pivi with `defineApp`: the screens, the home cards and the
+  events. The `browse` screen has the sidebar and opens series pages in place; `card-0` …
+  `card-11` are one series page per home card, so a home card opens its series directly (fixed
+  ids, since the host never forgets a screen and caps how many an app may publish). A home
+  card's page starts loading when its skeleton row fires `onReachEnd`, since nothing else tells
+  the app a screen opened.
+- `api.ts`: Crunchyroll's app API (beta-api.crunchyroll.com): an anonymous token from the
+  Android TV client's public credentials (`BASIC_AUTH`) gives the catalog: browse (popular, new,
+  by genre, by simulcast season), search, genres, seasonal tags, series, seasons, episodes.
+  Titles and descriptions come in the user's locale. The parse functions are tested against
+  recorded responses in `fixtures/` (`api.spec.ts`); re-record them when the API changes.
+- `history.ts`: recent searches and recently viewed series, per profile in `/storage`.
+- `i18n.ts`: the app's own text in English and German.
 
 ## What is implemented
 
-Browsing (the catalog's popular list), search, and a series page with one shelf of episodes per
-season. Everything works anonymously. Playback is deliberately not implemented: every stream
-Crunchyroll serves (free episodes included) is Widevine-DRM protected, which pivi's player
-cannot decrypt, so the manifest doesn't declare `playback` and episodes are information only.
-Also not implemented: sign-in (account tokens), watchlists, simulcast calendars.
+Popular, newly added, this season's simulcasts and genres, each as an endless grid; search with
+results as you type, keyboard suggestions and recent searches; recently viewed series; a series
+page with details, a season picker and the episodes of the chosen season (a running simulcast
+opens at its newest season); home cards (recently viewed, then simulcasts, then popular) that
+open their series page. Everything works anonymously.
+
+Playback is not implemented: every Crunchyroll stream is Widevine-DRM protected and needs a
+Premium account, and pivi's player has no DRM license support yet. Episodes and series open on
+crunchyroll.com on the paired phone instead (`openOnPhone`). Also not implemented: sign-in,
+watchlists and watch progress, which all need an account.
+
+## Testing against the live API
+
+`bun run dev` proxies the app's traffic like the sandbox does. Script a session by piping
+commands, for example
+`(sleep 10; echo "event browse series:GRDV0019R"; sleep 5; echo "screen browse"; echo problems; echo quit) | bun run dev`.
 
 ## Commands
 

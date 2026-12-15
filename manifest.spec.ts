@@ -14,9 +14,10 @@ describe('the Crunchyroll app manifest', () => {
 	});
 
 	it('declares what the app actually does', () => {
-		// No `playback`: every Crunchyroll stream is Widevine-DRM protected,
-		// which pivi's player cannot decrypt.
+		// No `playback` yet: every Crunchyroll stream is Widevine-DRM protected,
+		// which pivi's player has no license support for.
 		expect(manifest.features).toEqual(['dashboard', 'screen']);
+		expect(manifest.permissions).toEqual(['network', 'storage']);
 		expect(manifest.entryScreenId).toBe('browse');
 	});
 });

@@ -1,0 +1,539 @@
+{
+	"data": [
+		{
+			"id": "G69XGG44R",
+			"channel_id": "crunchyroll",
+			"series_id": "GRDV0019R",
+			"series_title": "JUJUTSU KAISEN",
+			"series_slug_title": "jujutsu-kaisen",
+			"season_id": "G6Q9GGV46",
+			"season_title": "JUJUTSU KAISEN",
+			"season_slug_title": "jujutsu-kaisen",
+			"season_number": 1,
+			"episode": "1",
+			"episode_number": 1,
+			"sequence_number": 1,
+			"season_display_number": "",
+			"season_sequence_number": 1,
+			"production_episode_id": "",
+			"title": "Ryomen Sukuna",
+			"slug_title": "ryomen-sukuna",
+			"description": "Itadori and Fushiguro race against time to save classmates from a cursed object's deadly allure.",
+			"next_episode_id": "G64G2V2VR",
+			"next_episode_title": "For Myself",
+			"hd_flag": true,
+			"maturity_ratings": [
+				"16"
+			],
+			"extended_maturity_rating": {
+				"system": "cr-tv",
+				"rating": "16",
+				"level": "M2"
+			},
+			"is_mature": false,
+			"mature_blocked": false,
+			"episode_air_date": "2020-10-03T00:00:00Z",
+			"upload_date": "2020-10-03T00:00:00Z",
+			"availability_starts": "9998-11-30T17:45:00Z",
+			"availability_ends": "9998-11-30T17:45:00Z",
+			"eligible_region": "US",
+			"available_date": null,
+			"free_available_date": "9998-11-30T17:45:00Z",
+			"premium_date": null,
+			"premium_available_date": "2020-10-03T15:00:00Z",
+			"is_subbed": true,
+			"is_dubbed": true,
+			"is_clip": false,
+			"seo_title": "",
+			"seo_description": "",
+			"season_tags": [],
+			"available_offline": true,
+			"subtitle_locales": [
+				"ar-SA",
+				"de-DE",
+				"en-US",
+				"es-419",
+				"es-ES",
+				"fr-FR",
+				"it-IT",
+				"pt-BR",
+				"ru-RU",
+				"pl-PL"
+			],
+			"availability_notes": "",
+			"audio_locale": "ja-JP",
+			"closed_captions_available": false,
+			"identifier": "GRDV0019R|S00170749|E1",
+			"content_descriptors": [
+				"Violence",
+				"Profanity",
+				"Nudity",
+				"Smoking"
+			],
+			"content_descriptors_with_symbol": [
+				{
+					"label": "Violence"
+				},
+				{
+					"label": "Profanity"
+				},
+				{
+					"label": "Nudity"
+				},
+				{
+					"label": "Smoking"
+				}
+			],
+			"media_type": "episode",
+			"slug": "",
+			"images": {
+				"thumbnail": [
+					[
+						{
+							"width": 320,
+							"height": 180,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/0904854dd2cb77f3c18934da4363d157.png"
+						},
+						{
+							"width": 600,
+							"height": 338,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/0904854dd2cb77f3c18934da4363d157.png"
+						},
+						{
+							"width": 640,
+							"height": 360,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/0904854dd2cb77f3c18934da4363d157.png"
+						},
+						{
+							"width": 800,
+							"height": 450,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/0904854dd2cb77f3c18934da4363d157.png"
+						},
+						{
+							"width": 1200,
+							"height": 675,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/0904854dd2cb77f3c18934da4363d157.png"
+						},
+						{
+							"width": 1440,
+							"height": 810,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/0904854dd2cb77f3c18934da4363d157.png"
+						},
+						{
+							"width": 1600,
+							"height": 900,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/0904854dd2cb77f3c18934da4363d157.png"
+						},
+						{
+							"width": 1920,
+							"height": 1080,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/0904854dd2cb77f3c18934da4363d157.png"
+						}
+					]
+				]
+			},
+			"duration_ms": 1435019,
+			"ad_breaks": [
+				{
+					"type": "preroll",
+					"offset_ms": 0
+				},
+				{
+					"type": "midroll",
+					"offset_ms": 358754
+				},
+				{
+					"type": "midroll",
+					"offset_ms": 717509
+				},
+				{
+					"type": "midroll",
+					"offset_ms": 1076264
+				}
+			],
+			"is_premium_only": true,
+			"listing_id": "",
+			"recent_audio_locale": "ja-JP",
+			"recent_variant": "",
+			"availability_status": "premium_only",
+			"language_presentation": {
+				"audio_notation": "EN",
+				"text_notation": "EN",
+				"is_original_audio": false,
+				"audio_locale": "en-US",
+				"text_locale": "en-US",
+				"audio_notation_reason": "default",
+				"text_notation_reason": "default"
+			},
+			"roles": [
+				"main"
+			]
+		},
+		{
+			"id": "G64G2V2VR",
+			"channel_id": "crunchyroll",
+			"series_id": "GRDV0019R",
+			"series_title": "JUJUTSU KAISEN",
+			"series_slug_title": "jujutsu-kaisen",
+			"season_id": "G6Q9GGV46",
+			"season_title": "JUJUTSU KAISEN",
+			"season_slug_title": "jujutsu-kaisen",
+			"season_number": 1,
+			"episode": "2",
+			"episode_number": 2,
+			"sequence_number": 2,
+			"season_display_number": "",
+			"season_sequence_number": 1,
+			"production_episode_id": "",
+			"title": "For Myself",
+			"slug_title": "for-myself",
+			"description": "Itadori wakes up in an unfamiliar room and before him rests Gojo Satoru, a teacher at Jujutsu High, who declares Itadori's secret execution has been decided upon. Gojo presents Itadori with two options. He can be executed immediately, or he can hunt down all 20 of Ryomen Sukuna's fingers and die after absorbing all of them...",
+			"next_episode_id": "G6JK7W70R",
+			"next_episode_title": "Girl of Steel",
+			"hd_flag": true,
+			"maturity_ratings": [
+				"16"
+			],
+			"extended_maturity_rating": {
+				"system": "cr-tv",
+				"rating": "16",
+				"level": "M2"
+			},
+			"is_mature": false,
+			"mature_blocked": false,
+			"episode_air_date": "2020-10-10T00:00:00Z",
+			"upload_date": "2020-10-10T00:00:00Z",
+			"availability_starts": "9998-11-30T17:45:00Z",
+			"availability_ends": "9998-11-30T17:45:00Z",
+			"eligible_region": "US",
+			"available_date": null,
+			"free_available_date": "9998-11-30T17:45:00Z",
+			"premium_date": null,
+			"premium_available_date": "2020-10-10T15:00:00Z",
+			"is_subbed": true,
+			"is_dubbed": true,
+			"is_clip": false,
+			"seo_title": "",
+			"seo_description": "",
+			"season_tags": [],
+			"available_offline": true,
+			"subtitle_locales": [
+				"ar-SA",
+				"de-DE",
+				"en-US",
+				"es-419",
+				"es-ES",
+				"fr-FR",
+				"it-IT",
+				"pt-BR",
+				"ru-RU",
+				"pl-PL"
+			],
+			"availability_notes": "",
+			"audio_locale": "ja-JP",
+			"closed_captions_available": false,
+			"identifier": "GRDV0019R|S00170749|E2",
+			"content_descriptors": [
+				"Violence",
+				"Profanity",
+				"Nudity",
+				"Smoking"
+			],
+			"content_descriptors_with_symbol": [
+				{
+					"label": "Violence"
+				},
+				{
+					"label": "Profanity"
+				},
+				{
+					"label": "Nudity"
+				},
+				{
+					"label": "Smoking"
+				}
+			],
+			"media_type": "episode",
+			"slug": "",
+			"images": {
+				"thumbnail": [
+					[
+						{
+							"width": 320,
+							"height": 180,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/85a7e1a4aace2bda661225eba4346081.png"
+						},
+						{
+							"width": 600,
+							"height": 338,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/85a7e1a4aace2bda661225eba4346081.png"
+						},
+						{
+							"width": 640,
+							"height": 360,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/85a7e1a4aace2bda661225eba4346081.png"
+						},
+						{
+							"width": 800,
+							"height": 450,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/85a7e1a4aace2bda661225eba4346081.png"
+						},
+						{
+							"width": 1200,
+							"height": 675,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/85a7e1a4aace2bda661225eba4346081.png"
+						},
+						{
+							"width": 1440,
+							"height": 810,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/85a7e1a4aace2bda661225eba4346081.png"
+						},
+						{
+							"width": 1600,
+							"height": 900,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/85a7e1a4aace2bda661225eba4346081.png"
+						},
+						{
+							"width": 1920,
+							"height": 1080,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/85a7e1a4aace2bda661225eba4346081.png"
+						}
+					]
+				]
+			},
+			"duration_ms": 1434935,
+			"ad_breaks": [
+				{
+					"type": "preroll",
+					"offset_ms": 0
+				},
+				{
+					"type": "midroll",
+					"offset_ms": 358733
+				},
+				{
+					"type": "midroll",
+					"offset_ms": 717467
+				},
+				{
+					"type": "midroll",
+					"offset_ms": 1076201
+				}
+			],
+			"is_premium_only": true,
+			"listing_id": "",
+			"recent_audio_locale": "ja-JP",
+			"recent_variant": "",
+			"availability_status": "premium_only",
+			"language_presentation": {
+				"audio_notation": "EN",
+				"text_notation": "EN",
+				"is_original_audio": false,
+				"audio_locale": "en-US",
+				"text_locale": "en-US",
+				"audio_notation_reason": "default",
+				"text_notation_reason": "default"
+			},
+			"roles": [
+				"main"
+			]
+		},
+		{
+			"id": "G6JK7W70R",
+			"channel_id": "crunchyroll",
+			"series_id": "GRDV0019R",
+			"series_title": "JUJUTSU KAISEN",
+			"series_slug_title": "jujutsu-kaisen",
+			"season_id": "G6Q9GGV46",
+			"season_title": "JUJUTSU KAISEN",
+			"season_slug_title": "jujutsu-kaisen",
+			"season_number": 1,
+			"episode": "3",
+			"episode_number": 3,
+			"sequence_number": 3,
+			"season_display_number": "",
+			"season_sequence_number": 1,
+			"production_episode_id": "",
+			"title": "Girl of Steel",
+			"slug_title": "girl-of-steel",
+			"description": "Itadori, Fushiguro, and Gojo head out to meet up with the third first year, Kugizaki Nobara. Thereafter they head to an abandoned building where Gojo tasks Itadori and Kugizaki with exorcising the curses lurking inside. Once inside the building Itadori and Kugizaki split up to look for the curses and Kugizaki faces off against a cunning curse that takes a child hostage.",
+			"next_episode_id": "G6KKD9D36",
+			"next_episode_title": "Curse Womb Must Die",
+			"hd_flag": true,
+			"maturity_ratings": [
+				"16"
+			],
+			"extended_maturity_rating": {
+				"system": "cr-tv",
+				"rating": "16",
+				"level": "M2"
+			},
+			"is_mature": false,
+			"mature_blocked": false,
+			"episode_air_date": "2020-10-17T00:00:00Z",
+			"upload_date": "2020-10-17T00:00:00Z",
+			"availability_starts": "9998-11-30T17:45:00Z",
+			"availability_ends": "9998-11-30T17:45:00Z",
+			"eligible_region": "US",
+			"available_date": null,
+			"free_available_date": "9998-11-30T17:45:00Z",
+			"premium_date": null,
+			"premium_available_date": "2020-10-17T15:00:00Z",
+			"is_subbed": true,
+			"is_dubbed": true,
+			"is_clip": false,
+			"seo_title": "",
+			"seo_description": "",
+			"season_tags": [],
+			"available_offline": true,
+			"subtitle_locales": [
+				"ar-SA",
+				"de-DE",
+				"en-US",
+				"es-419",
+				"es-ES",
+				"fr-FR",
+				"it-IT",
+				"pt-BR",
+				"ru-RU",
+				"pl-PL"
+			],
+			"availability_notes": "",
+			"audio_locale": "ja-JP",
+			"closed_captions_available": false,
+			"identifier": "GRDV0019R|S00170749|E3",
+			"content_descriptors": [
+				"Violence",
+				"Profanity",
+				"Nudity",
+				"Smoking"
+			],
+			"content_descriptors_with_symbol": [
+				{
+					"label": "Violence"
+				},
+				{
+					"label": "Profanity"
+				},
+				{
+					"label": "Nudity"
+				},
+				{
+					"label": "Smoking"
+				}
+			],
+			"media_type": "episode",
+			"slug": "",
+			"images": {
+				"thumbnail": [
+					[
+						{
+							"width": 320,
+							"height": 180,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/4e06e805132befeb8cfc32df8c85f4c2.png"
+						},
+						{
+							"width": 600,
+							"height": 338,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/4e06e805132befeb8cfc32df8c85f4c2.png"
+						},
+						{
+							"width": 640,
+							"height": 360,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/4e06e805132befeb8cfc32df8c85f4c2.png"
+						},
+						{
+							"width": 800,
+							"height": 450,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/4e06e805132befeb8cfc32df8c85f4c2.png"
+						},
+						{
+							"width": 1200,
+							"height": 675,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/4e06e805132befeb8cfc32df8c85f4c2.png"
+						},
+						{
+							"width": 1440,
+							"height": 810,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/4e06e805132befeb8cfc32df8c85f4c2.png"
+						},
+						{
+							"width": 1600,
+							"height": 900,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/4e06e805132befeb8cfc32df8c85f4c2.png"
+						},
+						{
+							"width": 1920,
+							"height": 1080,
+							"type": "thumbnail",
+							"source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/4e06e805132befeb8cfc32df8c85f4c2.png"
+						}
+					]
+				]
+			},
+			"duration_ms": 1434977,
+			"ad_breaks": [
+				{
+					"type": "preroll",
+					"offset_ms": 0
+				},
+				{
+					"type": "midroll",
+					"offset_ms": 358744
+				},
+				{
+					"type": "midroll",
+					"offset_ms": 717488
+				},
+				{
+					"type": "midroll",
+					"offset_ms": 1076232
+				}
+			],
+			"is_premium_only": true,
+			"listing_id": "",
+			"recent_audio_locale": "ja-JP",
+			"recent_variant": "",
+			"availability_status": "premium_only",
+			"language_presentation": {
+				"audio_notation": "EN",
+				"text_notation": "EN",
+				"is_original_audio": false,
+				"audio_locale": "en-US",
+				"text_locale": "en-US",
+				"audio_notation_reason": "default",
+				"text_notation_reason": "default"
+			},
+			"roles": [
+				"main"
+			]
+		}
+	],
+	"total": 24,
+	"meta": {
+		"versions_considered": true
+	}
+}
